@@ -19,6 +19,7 @@ Based on the verified artifacts in the workspace:
 | :--- | :--- |
 | [Architecture](docs/ARCHITECTURE.md) | System layout, frontend proxy routing, Tailwind theme, and schema-derived domain concepts |
 | [Database Schema](docs/DATABASE_SCHEMA.md) | Complete SQLite schema, ER diagram, constraints, indexes, and observed sample values |
+| [Data Requirements](docs/DATA_REQUIREMENTS.md) | Tabular input/output data specifications, column requirements, and Mermaid flow diagrams |
 | [API Reference](docs/API.md) | Verified `/api/*` proxy configuration and pending endpoint inventory |
 | [Setup & Recovery](docs/SETUP.md) | Workspace integrity status, restoration checklist, and database inspection commands |
 
@@ -27,7 +28,7 @@ Based on the verified artifacts in the workspace:
 | Path | Current Status | Notes |
 | :--- | :--- | :--- |
 | `README.md` | Restored | Replaced corrupted zero-byte file with verified project documentation |
-| `docs/` | Added | Markdown documentation (`ARCHITECTURE.md`, `DATABASE_SCHEMA.md`, `API.md`, `SETUP.md`) |
+| `docs/` | Added | Markdown documentation (`ARCHITECTURE.md`, `DATABASE_SCHEMA.md`, `DATA_REQUIREMENTS.md`, `API.md`, `SETUP.md`) |
 | `timetable.db` | Intact (303,104 bytes) | SQLite database containing schema and sample term data (`Fall 2026`) |
 | `frontend/next.config.js` | Intact | Rewrites `/api/:path*` to `http://127.0.0.1:8000/api/:path*` |
 | `frontend/tailwind.config.js` | Intact | Tailwind content globs and custom `brand` green palette |
