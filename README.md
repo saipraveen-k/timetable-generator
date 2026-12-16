@@ -1,4 +1,11 @@
-# Timetable Generator
+Time Table:
+1.	No clashes in Timeslots of faculty
+2.	Utlize all the periods of the faculty
+3.	Enable students to choose the periods of the faculty without missing any period of the day
+4.	Allocate students by the limit of the student per class  
+5.	No same faculty repeat in same time table 
+6.	Follow LTPC
+7.	Assign second person according to the free hours of the faculty# Timetable Generator
 
 > **Workspace Status Notice:** Several source files and directories in this repository are currently empty or contain null (`0x00`) bytes—likely from an interrupted file transfer (note the macOS `._*` metadata files). Specifically, `backend/`, `frontend/src/`, `frontend/.next/`, `frontend/package.json`, `frontend/tsconfig.json`, `frontend/postcss.config.js`, `frontend/next-env.d.ts`, and `test_*.py` currently have no recoverable source code on disk.
 >
